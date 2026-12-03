@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<odoo noupdate="1">
+    <record id="demo_delivery_product_1" model="product.product">
+            <field name="name">Delivery</field>
+            <field name="standard_price">99</field>
+            <field name="list_price">99</field>
+            <field name="type">service</field>
+            <field name="uom_id" ref="uom.product_uom_unit"/>
+        </record>
+</odoo>
